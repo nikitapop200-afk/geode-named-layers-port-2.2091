@@ -1,5 +1,5 @@
 #include <Geode/Geode.hpp>
-#include <cvolton.level-id-api/include/EditorIDs.hpp>
+#include <cvolton.level-id-api/EditorIDs.hpp>
 #include <razoom.save_level_data_api/include/SaveLevelDataApi.hpp>
 #include <Geode/modify/EditorPauseLayer.hpp>
 #include <Geode/modify/SetGroupIDLayer.hpp>
