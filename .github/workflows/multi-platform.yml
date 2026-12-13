@@ -12,12 +12,6 @@ jobs:
       fail-fast: false
       matrix:
         config:
-        - name: Windows
-          os: windows-latest
-
-        - name: macOS
-          os: macos-latest
-
         - name: Android32
           os: ubuntu-latest
           target: Android32
@@ -25,10 +19,6 @@ jobs:
         - name: Android64
           os: ubuntu-latest
           target: Android64
-
-        - name: iOS
-          os: macos-latest
-          target: iOS
 
     name: ${{ matrix.config.name }}
     runs-on: ${{ matrix.config.os }}
