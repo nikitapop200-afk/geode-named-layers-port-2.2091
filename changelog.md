@@ -1,3 +1,6 @@
+# 1.2.1
+- Port to GD 2.2091
+
 # 1.2.0
 - Port to GD 2.2081
 - Usage of <co>Save Level Data API</c> to store layer names
